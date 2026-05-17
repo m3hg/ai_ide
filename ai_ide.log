@@ -1,0 +1,18 @@
+2026-05-17 12:21:29,476 [ERROR] core.puter_client: Failed to discover models: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:29,477 [WARNING] utils.retry: Function discover_models attempt 1 failed, retrying in 1.0s: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:30,521 [ERROR] core.puter_client: Failed to discover models: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:30,521 [WARNING] utils.retry: Function discover_models attempt 2 failed, retrying in 2.1s: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:32,660 [ERROR] core.puter_client: Failed to discover models: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:32,661 [WARNING] utils.retry: Function discover_models attempt 3 failed, retrying in 4.2s: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:36,897 [ERROR] core.puter_client: Failed to discover models: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:36,897 [ERROR] utils.retry: Function discover_models failed after 3 retries: 404 Client Error: Not Found for url: https://api.puter.com/ai/models
+2026-05-17 12:21:36,898 [WARNING] ui.main_window: Failed to load models: discover_models failed after 3 retries
+2026-05-17 12:29:17,707 [INFO] core.puter_client: Discovered 542 models from Puter
+2026-05-17 12:29:57,290 [INFO] core.workspace: Workspace set to: C:\Users\m3hg9\Downloads
+2026-05-17 12:30:07,004 [ERROR] core.puter_client: Chat request failed: 401 Client Error: Unauthorized for url: https://api.puter.com/puterai/openai/v1/chat/completions
+2026-05-17 12:30:07,005 [WARNING] utils.retry: Function chat attempt 1 failed, retrying in 2.0s: 401 Client Error: Unauthorized for url: https://api.puter.com/puterai/openai/v1/chat/completions
+2026-05-17 12:30:09,047 [ERROR] core.puter_client: Chat request failed: 401 Client Error: Unauthorized for url: https://api.puter.com/puterai/openai/v1/chat/completions
+2026-05-17 12:30:09,048 [WARNING] utils.retry: Function chat attempt 2 failed, retrying in 4.1s: 401 Client Error: Unauthorized for url: https://api.puter.com/puterai/openai/v1/chat/completions
+2026-05-17 12:30:13,187 [ERROR] core.puter_client: Chat request failed: 401 Client Error: Unauthorized for url: https://api.puter.com/puterai/openai/v1/chat/completions
+2026-05-17 12:30:13,188 [WARNING] utils.retry: Function chat attempt 3 failed, retrying in 8.2s: 401 Client Error: Unauthorized for url: https://api.puter.com/puterai/openai/v1/chat/completions
+2026-05-17 12:39:25,931 [INFO] core.puter_client: Discovered 542 models from Puter
